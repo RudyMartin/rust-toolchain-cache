@@ -66,3 +66,7 @@ RUST_TOOLCHAIN=stable RUST_CACHE_ROOT=/persist source scripts/bootstrap-cargo.sh
 For a supply-chain-frozen (vendored) project, this is all you need — once
 `cargo` is present, the build resolves dependencies from the repo's `vendor/`
 directory fully offline.
+
+## License
+
+The original cache scripts and workflows in this repository are licensed under the [MIT License](LICENSE). The Rust toolchain and other third-party components in release archives remain under their respective upstream licenses. Files copied from other projects retain their original license terms.
